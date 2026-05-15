@@ -20,7 +20,7 @@
 
 ---
 [![](https://komarev.com/ghpvc/?username=Snide34&icon=0&color=0)](https://visitcount.itsvg.in)
-<img width="1200" height="1200" alt="image" src="https://github.com/user-attachments/assets/9052fec2-376c-45cc-83ba-bef7a96e6a26" />
+<img width="120" height="120" alt="image" src="https://github.com/user-attachments/assets/9052fec2-376c-45cc-83ba-bef7a96e6a26" />
 
 
 <!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
